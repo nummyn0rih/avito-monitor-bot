@@ -1,0 +1,10 @@
+poll_interval_seconds: 600
+jitter_seconds: 60
+
+searches:
+  # URL должен быть «нормальный» URL результатов поиска Авито, открытый в браузере,
+  # а не ссылка на категорию. Проще всего: выстави фильтры на avito.ru и скопируй
+  # адрес из адресной строки.
+  - name: "Горные велосипеды 29″ до 65к"
+    url: "https://www.avito.ru/all/velosipedy/gornye/29-ASgBAgICAkS4AqgKspgVzNuRAw?cd=1&context=H4sIAAAAAAAA_wEmANn_YToxOntzOjE6InkiO3M6MTY6ImR5M1EzRE9sZHptREM1a0QiO32eyl89JgAAAA&f=ASgBAQECA0S4AqgK8ooOpIKUAbKYFczbkQMDQMLbFSSE45QD2pGZA4SfFzSkjpkDoo6ZA6COmQPYtxf0EJzvuRXG6rkVvNm5FaTUuRX407kViMy7FfrOuRWi77kVprW5FcrvuRXI77kVru~5FeiluRWOwLkVtMm5FayuuRUBRcaaDBV7ImZyb20iOjAsInRvIjo2NTAwMH0&s=104"
+    chat_id: null
